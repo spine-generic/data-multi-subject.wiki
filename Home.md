@@ -41,3 +41,10 @@ Config for git-annex is in .git/config:
 	annex-s3 = true
 	annex-uuid = 5a5447a8-a9b8-49bc-8276-01a62632b502
 ~~~
+
+## Load git-annex 8 on compute canada
+
+~~~
+module load StdEnv/2020
+module load git-annex
+~~~
