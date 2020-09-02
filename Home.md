@@ -47,4 +47,6 @@ Config for git-annex is in .git/config:
 ~~~
 module load StdEnv/2020
 module load git-annex
+# sync repository (amazon -> local)
+git-annex sync --no-push
 ~~~
