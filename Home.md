@@ -1,1 +1,1 @@
-
+[Contributing to the dataset](https://github.com/spine-generic/spine-generic/wiki/git-annex)
